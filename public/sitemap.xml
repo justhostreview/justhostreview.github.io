@@ -1,21 +1,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://justhostreview.github.io/posts/news/justhost-autumn-2026/</loc>
-    <lastmod>2026-09-29T00:00:00+00:00</lastmod>
+    <loc>https://justhostreview.github.io/posts/news/justhost-double11-2026/</loc>
+    <lastmod>2026-10-30T00:00:00+00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://justhostreview.github.io/posts/justhost-promo-codes/</loc>
-    <lastmod>2026-09-29T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-30T00:00:00+00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://justhostreview.github.io/</loc>
-    <lastmod>2026-09-29T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-30T00:00:00+00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://justhostreview.github.io/posts/</loc>
+    <lastmod>2026-10-30T00:00:00+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://justhostreview.github.io/posts/news/justhost-autumn-2026/</loc>
     <lastmod>2026-09-29T00:00:00+00:00</lastmod>
     <priority>0.5</priority>
   </url>
