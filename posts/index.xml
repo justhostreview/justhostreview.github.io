@@ -6,8 +6,15 @@
     <description>Recent content in 全部文章 on JustHost 实验室</description>
     <generator>Hugo -- 0.147.6</generator>
     <language>zh</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://justhostreview.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>新西伯利亚 VPS 推荐：JustHost、RuVDS、4VPS 怎么选？</title>
+      <link>https://justhostreview.github.io/posts/justhost-tutorials/novosibirsk-vps/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://justhostreview.github.io/posts/justhost-tutorials/novosibirsk-vps/</guid>
+      <description>对比 JustHost、RuVDS 和 4VPS 的新西伯利亚套餐、付款周期与退款限制。附 OVB1 测试 IP、天津联通和移动的历史延迟对照，以及在家验证晚高峰连接的方法。</description>
+    </item>
     <item>
       <title>JustHost 怎么样，值得买吗？优缺点点评与选购建议</title>
       <link>https://justhostreview.github.io/posts/justhost-review/</link>
@@ -202,7 +209,7 @@
       <link>https://justhostreview.github.io/posts/datacenter-reviews/novosibirsk-russia-ovb1/</link>
       <pubDate>Tue, 13 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://justhostreview.github.io/posts/datacenter-reviews/novosibirsk-russia-ovb1/</guid>
-      <description>本文分享 JustHost 新西伯利亚数据中心 Sirius 基础款 VPS 实测数据，包括国内三网延迟表现、带宽速度测试、路由追踪分析、I/O 性能跑分以及 24 小时稳定性监控结果，为选择俄罗斯机房 VPS 的用户提供真实参考依据。</description>
+      <description>本文分享 JustHost 新西伯利亚数据中心 Sirius 基础款 VPS 实测数据，包括国内三网延迟表现、带宽速度测试、路由追踪分析、I/O 性能跑分以及 多点连续 Ping 样本，为选择俄罗斯机房 VPS 的用户提供真实参考依据。</description>
     </item>
     <item>
       <title>JustHost 意大利巴勒莫机房，欧洲南部 VPS 延迟与性能实测</title>
