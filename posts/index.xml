@@ -6,8 +6,15 @@
     <description>Recent content in 全部文章 on JustHost 实验室</description>
     <generator>Hugo -- 0.147.6</generator>
     <language>zh</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://justhostreview.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>土耳其 VPS 推荐：伊斯坦布尔三家月付对比，国内访问会绕路吗？</title>
+      <link>https://justhostreview.github.io/posts/justhost-tutorials/turkey-vps/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://justhostreview.github.io/posts/justhost-tutorials/turkey-vps/</guid>
+      <description>对比 JustHost、JustVPS 和 UltaHost 伊斯坦布尔 VPS 的月付、备份费、IPv6 和机房选择。结合本站从上海到 IST1 的去程记录，判断何时值得加购带宽，付款前怎样验证线路。</description>
+    </item>
     <item>
       <title>新西伯利亚 VPS 推荐：JustHost、RuVDS、4VPS 怎么选？</title>
       <link>https://justhostreview.github.io/posts/justhost-tutorials/novosibirsk-vps/</link>
