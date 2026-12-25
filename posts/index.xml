@@ -6,8 +6,15 @@
     <description>Recent content in 全部文章 on JustHost 实验室</description>
     <generator>Hugo -- 0.147.6</generator>
     <language>zh</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://justhostreview.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>巴西圣保罗 VPS 推荐：SAO1 停售后怎么选，3 家替代方案对比</title>
+      <link>https://justhostreview.github.io/posts/justhost-tutorials/brazil-vps/</link>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://justhostreview.github.io/posts/justhost-tutorials/brazil-vps/</guid>
+      <description>JustHost 圣保罗 SAO1 已停售撤机。对比 Hostinger、Vultr 和 UltaHost 在巴西的库存、价格、续费与退款条款，并结合 SAO1 历史实测说明国内 300ms+ 绕路原因及下单前核验步骤。</description>
+    </item>
     <item>
       <title>土耳其 VPS 推荐：伊斯坦布尔三家月付对比，国内访问会绕路吗？</title>
       <link>https://justhostreview.github.io/posts/justhost-tutorials/turkey-vps/</link>
