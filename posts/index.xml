@@ -9,6 +9,13 @@
     <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://justhostreview.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>达拉斯 VPS 推荐：4 家美国德州 VPS 价格、配置与选购建议</title>
+      <link>https://justhostreview.github.io/posts/justhost-tutorials/dallas-vps/</link>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://justhostreview.github.io/posts/justhost-tutorials/dallas-vps/</guid>
+      <description>对比 4 款达拉斯 VPS 的价格、硬盘和流量。RackNerd 年付 $21.99，用多久比 Vultr 按月计价更省？JustHost 和 JustVPS 加上备份后，每月各要付多少？</description>
+    </item>
+    <item>
       <title>芝加哥 VPS 推荐：3 家月费对比，附 JustHost CHI1 三网实测</title>
       <link>https://justhostreview.github.io/posts/justhost-tutorials/chicago-vps/</link>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
@@ -384,7 +391,7 @@
       <link>https://justhostreview.github.io/posts/datacenter-reviews/dallas-usa-dal1/</link>
       <pubDate>Sat, 03 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://justhostreview.github.io/posts/datacenter-reviews/dallas-usa-dal1/</guid>
-      <description>分享 JustHost 达拉斯数据中心基础款 VPS 实测数据，包括国内三网延迟、带宽速度、路由追踪等关键性能指标。采用 Sirius 套餐配置进行全方位测试，为有美国西南部节点需求的用户提供真实参考依据。</description>
+      <description>2026 年 1 月 1 日测试 JustHost 达拉斯 DAL1 的 Sirius 套餐。国内 159 个探针平均往返延迟 236 ms，电信家宽下载 10 秒平均 17.5 Mbps。附上海电信去程、14 个测点丢包记录与硬盘测试。</description>
     </item>
     <item>
       <title>JustHost 罗马尼亚布加勒斯特 OTP1 机房速度与性能实测</title>
